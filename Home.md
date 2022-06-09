@@ -1,7 +1,7 @@
 Welcome to the AngelscriptSonar wiki!
 
-To Do:
-Allow for custom ping sprites
-Add "stem" to z plane for 3D sonar
-Add toggle between 3D and 2D, clamp 2D's z
-Allow for different orientations, e.g. sloped displays
+To Do:<br>
+Allow for custom ping sprites<br>
+Add "stem" to z plane for 3D sonar<br>
+Add toggle between 3D and 2D, clamp 2D's z<br>
+Allow for different orientations, e.g. sloped displays<br>
